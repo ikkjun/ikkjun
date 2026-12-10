@@ -21,7 +21,7 @@
 - ☕ **Java · Spring Framework**로 서버 애플리케이션을 개발하고 학습
 - 🗄️ MariaDB · Oracle · MySQL 환경에서 쿼리 작성과 데이터 처리 경험
 - 🔐 **정보보안**에 관심을 두고 시큐어 코딩을 공부 중
-- 🌱 SK쉴더스 루키즈 **생성형 AI 활용 사이버 보안 전문인력 양성과정 36기** 참여 
+- 🌱 SK쉴더스 루키즈 **클라우드 기반 스마트 융합보안 과정** 참여 예정
 
 ---
 
@@ -60,7 +60,7 @@
 |:---|:---|:---:|
 | 🔐 **Secure Coding VS Code Extension** | 코드의 보안 약점을 실시간으로 검사하고, 업로드한 가이드 문서에서 근거를 찾아 보여 주는 확장 | 📅 개발 예정 |
 | 👕 **Clothing Diary** | 그날 입은 옷을 기록하는 다이어리 웹/앱 (웹 → 안드로이드, 자동 태깅 검토) | 🛠 개발 중 |
-| 📚 [**tech-knowledge-base**](https://github.com/ikkjun/tech-knowledge-base) | 공부한 기술을 정리하는 저장소 | ✍️ 진행 중 |
+| 📚 [**tech-knowledge-base**](https://github.com/ikkjun/tech-knowledge-base) | 공부한 기술 지식을 정리하는 저장소 | ✍️ 진행 중 |
 
 ---
 
@@ -79,11 +79,21 @@
 ## 📊 GitHub Stats
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=ikkjun&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ikkjun&theme=tokyo-night&hide_border=true&area=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ikkjun/ikkjun/output/github-snake-dark.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/ikkjun/ikkjun/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
