@@ -79,6 +79,7 @@
 
 > 매일 보안 뉴스를 읽고 핵심을 정리합니다 · [전체 뉴스 아카이브 보기 →](https://github.com/ikkjun/security-news)
 
+<!-- NEWS:START -->
 | 날짜 | 분류 | 헤드라인 |
 |:---:|:---:|:---|
 | 2026.12.19 | `Incident` | ['정보 노출'이라더니 8일 만에 악용 확인... 마이크로소프트, 윈도우 IIS2Bleed 결함 경고](https://github.com/ikkjun/security-news/blob/main/2026/12/ms_windows_iis2bleed_cve_2026_145705.md) |
@@ -86,6 +87,7 @@
 | 2026.12.17 | `Incident` | [MS 365 노린 피싱 도구 '호스타일 하버' 발견... 비밀번호 바꿔도 재접속 우려](https://github.com/ikkjun/security-news/blob/main/2026/12/ms365_hostile_harbor_phishing.md) |
 | 2026.12.16 | `Trend` | [[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼](https://github.com/ikkjun/security-news/blob/main/2026/12/waf_waap_ai_api_security_report.md) |
 | 2026.12.15 | `Policy` | [[이슈칼럼] 망분리로 돌아가면 안전해질까 - AI 공격 시대, 보호와 회복력의 결합](https://github.com/ikkjun/security-news/blob/main/2026/12/ai_era_network_segmentation_n2sf_cyber_resilience.md) |
+<!-- NEWS:END -->
 
 ---
 
