@@ -52,16 +52,15 @@
   <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,eclipse&theme=dark" />
 </p>
 
-/*
----
+<!-- ---
 
 ## 🚀 Projects
 
 | 프로젝트 | 설명 | 상태 |
 |:---|:---|:---:|
 | 🔐 **Secure Coding VS Code Extension** | 코드의 보안 약점을 실시간으로 검사하고, 업로드한 가이드 문서에서 근거를 찾아 보여 주는 확장 | 📅 개발 예정 |
-| 👕 **Clothing Diary** | 그날 입은 옷을 기록하는 다이어리 웹/앱 (웹 → 안드로이드, 자동 태깅 검토) | 🛠 개발 중 |
-*/
+| 👕 **Clothing Diary** | 그날 입은 옷을 기록하는 다이어리 웹/앱 (웹 → 안드로이드, 자동 태깅 검토) | 🛠 개발 중 | -->
+
 ---
 
 ## 📖 Studying
