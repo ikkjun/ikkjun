@@ -60,7 +60,32 @@
 |:---|:---|:---:|
 | 🔐 **Secure Coding VS Code Extension** | 코드의 보안 약점을 실시간으로 검사하고, 업로드한 가이드 문서에서 근거를 찾아 보여 주는 확장 | 📅 개발 예정 |
 | 👕 **Clothing Diary** | 그날 입은 옷을 기록하는 다이어리 웹/앱 (웹 → 안드로이드, 자동 태깅 검토) | 🛠 개발 중 |
-| 📚 [**tech-knowledge-base**](https://github.com/ikkjun/tech-knowledge-base) | 공부한 기술 지식을 정리하는 저장소 | ✍️ 진행 중 |
+
+---
+
+## 📖 Studying
+
+### 📚 Books
+
+> 완독한 기술 서적 · [전체 독서 기록 보기 →](https://github.com/ikkjun/tech-knowledge-base)
+
+| 책 | 기간 | 핵심 내용 |
+|:---|:---:|:---|
+| [**혼자 공부하는 컴퓨터 구조 + 운영체제**](https://github.com/ikkjun/tech-knowledge-base/blob/main/books/혼자_공부하는_컴퓨터_구조_%2B_운영체제.md)<br><sub>강민철 저 · 한빛미디어</sub> | 2026.09.16 ~ 09.22 | CPU, 프로세스, 스레드, 스케줄링, 파일 시스템 |
+| [**성공과 실패를 결정하는 1%의 네트워크 원리**](https://github.com/ikkjun/tech-knowledge-base/blob/main/books/성공과_실패를_결정하는_1퍼센트의_네트워크_원리.md)<br><sub>Tsutomu Tone · 성안당</sub> | 2026.09.23 ~ 10.03 | 웹 브라우저, TCP/IP, LAN 드라이버, 허브, 라우터, 액세스 회선, 전화국, 통신사, 대용량 광섬유, 방화벽, 캐시서버, 웹 서버 소프트웨어 |
+| [**The Linux Command Line**](https://github.com/ikkjun/tech-knowledge-base/blob/main/books/The_Linux_Command_Line.md)<br><sub>William Shotts · No Starch Press</sub> | 2026.10.03 ~ 10.26 | 쉘 학습, 환경과 설정, 기본 작업과 필수 도구, 쉘 스크립트 작성 |
+
+### 📰 Daily Security News
+
+> 매일 보안 뉴스를 읽고 핵심을 정리합니다 · [전체 뉴스 아카이브 보기 →](https://github.com/ikkjun/security-news)
+
+| 날짜 | 분류 | 헤드라인 |
+|:---:|:---:|:---|
+| 2026.12.19 | `Incident` | ['정보 노출'이라더니 8일 만에 악용 확인... 마이크로소프트, 윈도우 IIS2Bleed 결함 경고](https://github.com/ikkjun/security-news/blob/main/2026/12/ms_windows_iis2bleed_cve_2026_145705.md) |
+| 2026.12.18 | `Trend` | [SK쉴더스, "올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들"](https://github.com/ikkjun/security-news/blob/main/2026/12/sk_shieldus_2026_cyber_incident_report.md) |
+| 2026.12.17 | `Incident` | [MS 365 노린 피싱 도구 '호스타일 하버' 발견... 비밀번호 바꿔도 재접속 우려](https://github.com/ikkjun/security-news/blob/main/2026/12/ms365_hostile_harbor_phishing.md) |
+| 2026.12.16 | `Trend` | [[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼](https://github.com/ikkjun/security-news/blob/main/2026/12/waf_waap_ai_api_security_report.md) |
+| 2026.12.15 | `Policy` | [[이슈칼럼] 망분리로 돌아가면 안전해질까 - AI 공격 시대, 보호와 회복력의 결합](https://github.com/ikkjun/security-news/blob/main/2026/12/ai_era_network_segmentation_n2sf_cyber_resilience.md) |
 
 ---
 
