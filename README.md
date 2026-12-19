@@ -21,7 +21,7 @@
 - ☕ **Java · Spring Framework**로 서버 애플리케이션을 개발하고 학습
 - 🗄️ MariaDB · Oracle · MySQL 환경에서 쿼리 작성과 데이터 처리 경험
 - 🔐 **정보보안**에 관심을 두고 시큐어 코딩을 공부 중
-- 🌱 SK쉴더스 루키즈 **클라우드 기반 스마트 융합보안 과정** 참여 예정
+- 🌱 SK쉴더스 루키즈 **클라우드 기반 스마트 융합보안 과정** 참여 중
 
 ---
 
@@ -67,13 +67,13 @@
 
 ### 📚 Books
 
-> 완독한 기술 서적 · [전체 독서 기록 보기 →](https://github.com/ikkjun/tech-knowledge-base)
+> 완독한 기술 서적 · [전체 독서 기록 보기 →](https://github.com/ikkjun/reading-log)
 
 | 책 | 기간 | 핵심 내용 |
 |:---|:---:|:---|
-| [**혼자 공부하는 컴퓨터 구조 + 운영체제**](https://github.com/ikkjun/tech-knowledge-base/blob/main/books/혼자_공부하는_컴퓨터_구조_%2B_운영체제.md)<br><sub>강민철 저 · 한빛미디어</sub> | 2026.09.16 ~ 09.22 | CPU, 프로세스, 스레드, 스케줄링, 파일 시스템 |
-| [**성공과 실패를 결정하는 1%의 네트워크 원리**](https://github.com/ikkjun/tech-knowledge-base/blob/main/books/성공과_실패를_결정하는_1퍼센트의_네트워크_원리.md)<br><sub>Tsutomu Tone · 성안당</sub> | 2026.09.23 ~ 10.03 | 웹 브라우저, TCP/IP, LAN 드라이버, 허브, 라우터, 액세스 회선, 전화국, 통신사, 대용량 광섬유, 방화벽, 캐시서버, 웹 서버 소프트웨어 |
-| [**The Linux Command Line**](https://github.com/ikkjun/tech-knowledge-base/blob/main/books/The_Linux_Command_Line.md)<br><sub>William Shotts · No Starch Press</sub> | 2026.10.03 ~ 10.26 | 쉘 학습, 환경과 설정, 기본 작업과 필수 도구, 쉘 스크립트 작성 |
+| [**혼자 공부하는 컴퓨터 구조 + 운영체제**](https://github.com/ikkjun/reading-log/blob/main/books/혼자_공부하는_컴퓨터_구조_%2B_운영체제.md)<br><sub>강민철 저 · 한빛미디어</sub> | 2026.09.16 ~ 09.22 | CPU, 프로세스, 스레드, 스케줄링, 파일 시스템 |
+| [**성공과 실패를 결정하는 1%의 네트워크 원리**](https://github.com/ikkjun/reading-log/blob/main/books/성공과_실패를_결정하는_1퍼센트의_네트워크_원리.md)<br><sub>Tsutomu Tone · 성안당</sub> | 2026.09.23 ~ 10.03 | 웹 브라우저, TCP/IP, LAN 드라이버, 허브, 라우터, 액세스 회선, 전화국, 통신사, 대용량 광섬유, 방화벽, 캐시서버, 웹 서버 소프트웨어 |
+| [**The Linux Command Line**](https://github.com/ikkjun/reading-log/blob/main/books/The_Linux_Command_Line.md)<br><sub>William Shotts · No Starch Press</sub> | 2026.10.03 ~ 10.26 | 쉘 학습, 환경과 설정, 기본 작업과 필수 도구, 쉘 스크립트 작성 |
 
 ### 📰 Daily Security News
 
