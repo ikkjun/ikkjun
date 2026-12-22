@@ -82,11 +82,11 @@
 <!-- NEWS:START -->
 | 날짜 | 분류 | 헤드라인 |
 |:---:|:---:|:---|
+| 2026.12.22 | `Policy` | [“모두의 해킹 시대, 보안 실패 아닌 재난”... 이상근 교수, 고대票 취약점 탐지 툴 소개](https://github.com/ikkjun/security-news/blob/main/2026/12/korea_univ_vulfinder_ai_hacking.md) |
 | 2026.12.21 | `Incident` | [카스퍼스키 '네메스IIS' 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”](https://github.com/ikkjun/security-news/blob/main/2026/12/kaspersky_nemesiis_cve_2026_142748.md) |
 | 2026.12.20 | `Vulnerability` | [8년간 숨어 있던 리눅스 커널 취약점...일반 사용자도 최고 관리자 권한 획득 가능](https://github.com/ikkjun/security-news/blob/main/2026/12/linux_kernel_dirty_wrap_cve_2026_145930.md) |
 | 2026.12.19 | `Incident` | ['정보 노출'이라더니 8일 만에 악용 확인... 마이크로소프트, 윈도우 IIS2Bleed 결함 경고](https://github.com/ikkjun/security-news/blob/main/2026/12/ms_windows_iis2bleed_cve_2026_145705.md) |
 | 2026.12.18 | `Trend` | [SK쉴더스, "올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들"](https://github.com/ikkjun/security-news/blob/main/2026/12/sk_shieldus_2026_cyber_incident_report.md) |
-| 2026.12.17 | `Incident` | [MS 365 노린 피싱 도구 '호스타일 하버' 발견... 비밀번호 바꿔도 재접속 우려](https://github.com/ikkjun/security-news/blob/main/2026/12/ms365_hostile_harbor_phishing.md) |
 <!-- NEWS:END -->
 
 ---
