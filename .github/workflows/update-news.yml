@@ -2,7 +2,10 @@ name: Update security news
 
 on:
   schedule:
-    - cron: "0 21 * * *"  # daily at 06:00 KST (21:00 UTC)
+    # 정각(:00)은 GitHub 스케줄이 몰려 몇 시간씩 밀리거나 건너뛰는 일이 잦아서
+    # 정각을 피한 분(:17)에, 하루 4번(KST 03:17, 09:17, 15:17, 21:17) 실행한다.
+    # 바뀐 내용이 없으면 커밋하지 않으므로 여러 번 돌아도 기록이 쌓이지 않는다.
+    - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
