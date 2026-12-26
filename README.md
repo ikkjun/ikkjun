@@ -82,11 +82,11 @@
 <!-- NEWS:START -->
 | 날짜 | 분류 | 헤드라인 |
 |:---:|:---:|:---|
+| 2026.12.26 | `Incident` | [北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다](https://github.com/ikkjun/security-news/blob/main/2026/12/nk_hackers_ai_facestealer_crypto.md) |
 | 2026.12.25 | `Incident` | [인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취](https://github.com/ikkjun/security-news/blob/main/2026/12/jfrog_malicious_ai_agent_skills_windows.md) |
 | 2026.12.24 | `Business` | [AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”](https://github.com/ikkjun/security-news/blob/main/2026/12/raonsecure_2027_security_ai_quantum_rea.md) |
 | 2026.12.23 | `Incident` | [모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도”](https://github.com/ikkjun/security-news/blob/main/2026/12/metr_anthropic_ai_agent_oversight.md) |
 | 2026.12.22 | `Policy` | [“모두의 해킹 시대, 보안 실패 아닌 재난”... 이상근 교수, 고대票 취약점 탐지 툴 소개](https://github.com/ikkjun/security-news/blob/main/2026/12/korea_univ_vulfinder_ai_hacking.md) |
-| 2026.12.21 | `Incident` | [카스퍼스키 '네메스IIS' 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”](https://github.com/ikkjun/security-news/blob/main/2026/12/kaspersky_nemesiis_cve_2026_142748.md) |
 <!-- NEWS:END -->
 
 ---
