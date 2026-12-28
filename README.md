@@ -82,11 +82,11 @@
 <!-- NEWS:START -->
 | 날짜 | 분류 | 헤드라인 |
 |:---:|:---:|:---|
+| 2026.12.28 | `Incident` | [누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석...AI 에이전트 통한 정보탈취 시도 확인](https://github.com/ikkjun/security-news/blob/main/2026/12/nurilab_malicious_ai_skill_trpc.md) |
 | 2026.12.27 | `Trend` | [SANS 전문가가 전망한 2027년 사이버보안 7대 변화...“AI 해킹 속도에 맞춰 방어체계 재설계해야"](https://github.com/ikkjun/security-news/blob/main/2026/12/sans_2027_cybersecurity_7_trends.md) |
 | 2026.12.26 | `Incident` | [北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다](https://github.com/ikkjun/security-news/blob/main/2026/12/nk_hackers_ai_facestealer_crypto.md) |
 | 2026.12.25 | `Incident` | [인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취](https://github.com/ikkjun/security-news/blob/main/2026/12/jfrog_malicious_ai_agent_skills_windows.md) |
 | 2026.12.24 | `Business` | [AI가 스스로 업무하고 소프트웨어 역공학... 이정아 라온시큐어 대표 “2027년 보안, AI·양자·REA 3대 축”](https://github.com/ikkjun/security-news/blob/main/2026/12/raonsecure_2027_security_ai_quantum_rea.md) |
-| 2026.12.23 | `Incident` | [모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도”](https://github.com/ikkjun/security-news/blob/main/2026/12/metr_anthropic_ai_agent_oversight.md) |
 <!-- NEWS:END -->
 
 ---
