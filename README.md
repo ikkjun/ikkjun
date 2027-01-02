@@ -82,11 +82,11 @@
 <!-- NEWS:START -->
 | 날짜 | 분류 | 헤드라인 |
 |:---:|:---:|:---|
+| 2027.01.02 | `Incident` | [개인정보보호 인증 받은 RISS도 해킹...공공기관 개인정보 보호수준 평가 실효성 주목](https://github.com/ikkjun/security-news/blob/main/2027/01/keris_riss_personal_data_breach.md) |
+| 2027.01.01 | `Trend` | [보안기자들이 선정한 “2027 사이버보안 Hot Keywords”](https://github.com/ikkjun/security-news/blob/main/2027/01/boannews_2027_cybersecurity_hot_keywords.md) |
 | 2026.12.31 | `Incident` | [트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아](https://github.com/ikkjun/security-news/blob/main/2026/12/cisa_kev_trellix_papercut_vmware.md) |
 | 2026.12.30 | `Incident` | [\[단독\] 월 2만원 쓰던 구글 클라우드 이용자에 하루 2천만원 이상 청구...구글 “API 키 관리 책임은 고객에게”, 이상 사용 차단·피해 구제 체계 개선 시급](https://github.com/ikkjun/security-news/blob/main/2026/12/gcp_gemini_api_key_billing_incident.md) |
 | 2026.12.29 | `Policy` | [AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급](https://github.com/ikkjun/security-news/blob/main/2026/12/kr_security_patch_deadline_policy.md) |
-| 2026.12.28 | `Incident` | [누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석...AI 에이전트 통한 정보탈취 시도 확인](https://github.com/ikkjun/security-news/blob/main/2026/12/nurilab_malicious_ai_skill_trpc.md) |
-| 2026.12.27 | `Trend` | [SANS 전문가가 전망한 2027년 사이버보안 7대 변화...“AI 해킹 속도에 맞춰 방어체계 재설계해야"](https://github.com/ikkjun/security-news/blob/main/2026/12/sans_2027_cybersecurity_7_trends.md) |
 <!-- NEWS:END -->
 
 ---
